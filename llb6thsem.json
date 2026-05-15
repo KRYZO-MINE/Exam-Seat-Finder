@@ -1,0 +1,12 @@
+{
+  "course": "llb6thsem",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "LLB-603",
+      "SUBJECT NAME": "Information Technology Law"
+    }
+  ]
+}

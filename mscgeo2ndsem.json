@@ -1,0 +1,72 @@
+{
+  "course": "mscgeo2ndsem",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "20.05.2026",
+      "SUBJECT CODE": "P24GEO201T",
+      "SUBJECT NAME": "Research Methodology (Batch 2024)"
+    },
+    {
+      "ID": 2,
+      "DATE": "20.05.2026",
+      "SUBJECT CODE": "U25GEO201T",
+      "SUBJECT NAME": "Research Methodology(I) (Batch 2025)"
+    },
+    {
+      "ID": 3,
+      "DATE": "22.05.2026",
+      "SUBJECT CODE": "P24GEO202T",
+      "SUBJECT NAME": "Geography of India (Batch 2024)"
+    },
+    {
+      "ID": 4,
+      "DATE": "22.05.2026",
+      "SUBJECT CODE": "U25GEO202T",
+      "SUBJECT NAME": "Geography of India (Batch 2025)"
+    },
+    {
+      "ID": 5,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P24GEO203T",
+      "SUBJECT NAME": "Regional Development and Planning (Batch 2024)"
+    },
+    {
+      "ID": 6,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "U25GEO203T",
+      "SUBJECT NAME": "Oceanography (Batch 2025)"
+    },
+    {
+      "ID": 7,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P24GEO204T",
+      "SUBJECT NAME": "Political Geography (Batch 2024)"
+    },
+    {
+      "ID": 8,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "U25GEO211T",
+      "SUBJECT NAME": "Regional Development and Planning (Batch 2025)"
+    },
+    {
+      "ID": 9,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "U25GEO212T",
+      "SUBJECT NAME": "Political Geography (Batch 2025)"
+    },
+    {
+      "ID": 10,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "U25GEO213T",
+      "SUBJECT NAME": "Fundamentals of GIS and GNSS Technology(T) (Batch 2025)"
+    },
+    {
+      "ID": 11,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P24GEO205T",
+      "SUBJECT NAME": "Fundamentals of GIS and GNSS Technology(T) (Batch 2024)"
+    }
+  ]
+}

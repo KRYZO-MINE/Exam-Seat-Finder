@@ -1,0 +1,702 @@
+{
+  "course": "ba4thsem",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24ZOO401T",
+      "SUBJECT NAME": "Zoology-Cell Biology and Genetics"
+    },
+    {
+      "ID": 2,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24CHE402T",
+      "SUBJECT NAME": "Chemistry-Inorganic Chemistry-II"
+    },
+    {
+      "ID": 3,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24ELE401T",
+      "SUBJECT NAME": "Electronics-Operational Amplifier and Sinusoidal Oscillators"
+    },
+    {
+      "ID": 4,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24MAT405T(i)",
+      "SUBJECT NAME": "Numerical Techniques"
+    },
+    {
+      "ID": 5,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24BMC401T",
+      "SUBJECT NAME": "Introduction to Mass Communication"
+    },
+    {
+      "ID": 6,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24COA401T",
+      "SUBJECT NAME": "Commercial Arts, Designing and Painting-Advertising Foundation-III"
+    },
+    {
+      "ID": 7,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24FAD401T",
+      "SUBJECT NAME": "Fashion Designing-Basics of Garments Construction-II"
+    },
+    {
+      "ID": 8,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24MCO401T",
+      "SUBJECT NAME": "Mass Communication and Video Production-General Current Awareness (Media)"
+    },
+    {
+      "ID": 9,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24PSY401T",
+      "SUBJECT NAME": "Psychology-Social Psychology"
+    },
+    {
+      "ID": 10,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24HIN401T",
+      "SUBJECT NAME": "व्यावसायिक हिंदी कविता"
+    },
+    {
+      "ID": 11,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24ECO402T",
+      "SUBJECT NAME": "Agriculture Economics"
+    },
+    {
+      "ID": 12,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24ENG402T",
+      "SUBJECT NAME": "Indian Writing in English"
+    },
+    {
+      "ID": 13,
+      "DATE": "26.05.2026",
+      "SUBJECT CODE": "C24GEO402T",
+      "SUBJECT NAME": "Geography and Disaster Management"
+    },
+    {
+      "ID": 14,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24BOT401T",
+      "SUBJECT NAME": "Botany-Plant Anatomy & Embryology"
+    },
+    {
+      "ID": 15,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24CHE403T",
+      "SUBJECT NAME": "Chemistry-Organic Chemistry-I"
+    },
+    {
+      "ID": 16,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24PHY401T",
+      "SUBJECT NAME": "Physics-Optics"
+    },
+    {
+      "ID": 17,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24MAT402T",
+      "SUBJECT NAME": "Solid Geometry"
+    },
+    {
+      "ID": 18,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24BSS401T",
+      "SUBJECT NAME": "Physical Fitness and Wellness"
+    },
+    {
+      "ID": 19,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24BBA401T",
+      "SUBJECT NAME": "Business Administration-Micro Organisational Behaviour Business"
+    },
+    {
+      "ID": 20,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24BCM401T",
+      "SUBJECT NAME": "Commerce-Business Environment"
+    },
+    {
+      "ID": 21,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24BMC402T",
+      "SUBJECT NAME": "Reporting & Writing for Radio & Television"
+    },
+    {
+      "ID": 22,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24DEF401T",
+      "SUBJECT NAME": "Defence Studies-National Security-Conceptual Aspects, Basics of Operational Exercises-IV"
+    },
+    {
+      "ID": 23,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24HIN402T",
+      "SUBJECT NAME": "जनसंचार माध्यम एवं हिंदी"
+    },
+    {
+      "ID": 24,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24ECO403T",
+      "SUBJECT NAME": "Industrial Economics"
+    },
+    {
+      "ID": 25,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24ECO401T",
+      "SUBJECT NAME": "Economics-Macro Economics-II"
+    },
+    {
+      "ID": 26,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "C24GEO403T",
+      "SUBJECT NAME": "Economic Geography"
+    },
+    {
+      "ID": 27,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24CAP401T",
+      "SUBJECT NAME": "Cloud Computing"
+    },
+    {
+      "ID": 28,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24HIN401T",
+      "SUBJECT NAME": "हिंदी गद्य का विकास एवं प्रायोगिक व्याकरण"
+    },
+    {
+      "ID": 29,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24SKT401T",
+      "SUBJECT NAME": "Sanskrit-उपसर्ग अलंकार एवं (Sanskrit Language)"
+    },
+    {
+      "ID": 30,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24HIE401T",
+      "SUBJECT NAME": "Hindi Elective-हिंदी की श्रेष्ठ कहानियाँ (Hindi Language)"
+    },
+    {
+      "ID": 31,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24SAE401T",
+      "SUBJECT NAME": "Sanskrit Elective-महाकाव्य उपाख्यान एवं संधिविग्रह"
+    },
+    {
+      "ID": 32,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24FEN401T",
+      "SUBJECT NAME": "Phonetics and Grammar (Functional English) (English Language)"
+    },
+    {
+      "ID": 33,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24ENG401T",
+      "SUBJECT NAME": "English-Introduction to Drama and Intermediate Grammar"
+    },
+    {
+      "ID": 34,
+      "DATE": "29.05.2026",
+      "SUBJECT CODE": "C24GEO404T",
+      "SUBJECT NAME": "Morphometric Analysis"
+    },
+    {
+      "ID": 35,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24CHE401T",
+      "SUBJECT NAME": "Chemistry-Chemistry-IV"
+    },
+    {
+      "ID": 36,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24CHE404T",
+      "SUBJECT NAME": "Chemistry-Physical Chemistry-II"
+    },
+    {
+      "ID": 37,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24COS401T",
+      "SUBJECT NAME": "Computer Science-Computer Networks (Both Language)"
+    },
+    {
+      "ID": 38,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24MAT403T",
+      "SUBJECT NAME": "Partial Differential Equations"
+    },
+    {
+      "ID": 39,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24BSS402T",
+      "SUBJECT NAME": "Sports Sociology"
+    },
+    {
+      "ID": 40,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24BBA402T",
+      "SUBJECT NAME": "Business Administration-Marketing Decisions"
+    },
+    {
+      "ID": 41,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24BCM402T",
+      "SUBJECT NAME": "Commerce-Cost Accounting"
+    },
+    {
+      "ID": 42,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24CAP402T",
+      "SUBJECT NAME": "Front-end Development"
+    },
+    {
+      "ID": 43,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24BMC403T",
+      "SUBJECT NAME": "Writing for Advertising"
+    },
+    {
+      "ID": 44,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24HOS401T",
+      "SUBJECT NAME": "Home Science-Child Development"
+    },
+    {
+      "ID": 45,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24PHI401T",
+      "SUBJECT NAME": "Philosophy-Logic-II"
+    },
+    {
+      "ID": 46,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24HIN403T",
+      "SUBJECT NAME": "हिंदी अभ्यास"
+    },
+    {
+      "ID": 47,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24ECO404T",
+      "SUBJECT NAME": "Economics of Rural Development"
+    },
+    {
+      "ID": 48,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "C24ENG403T",
+      "SUBJECT NAME": "British Romantic Literature"
+    },
+    {
+      "ID": 49,
+      "DATE": "04.06.2026",
+      "SUBJECT CODE": "C24GEO401T",
+      "SUBJECT NAME": "Geography-Physical Geography-II"
+    },
+    {
+      "ID": 50,
+      "DATE": "02.06.2026",
+      "SUBJECT CODE": "C24MAT401T",
+      "SUBJECT NAME": "Mathematics-Mechanics"
+    },
+    {
+      "ID": 51,
+      "DATE": "02.06.2026",
+      "SUBJECT CODE": "C24HPE401T",
+      "SUBJECT NAME": "Health and Physical Education-Sports Nutrition"
+    },
+    {
+      "ID": 52,
+      "DATE": "02.06.2026",
+      "SUBJECT CODE": "C24MUI401T",
+      "SUBJECT NAME": "Music Instrumental-Basics Terminology of Hindustani Music-II"
+    },
+    {
+      "ID": 53,
+      "DATE": "02.06.2026",
+      "SUBJECT CODE": "C24MUS401T",
+      "SUBJECT NAME": "Music Vocal-Historical Study of Musical Terms"
+    },
+    {
+      "ID": 54,
+      "DATE": "02.06.2026",
+      "SUBJECT CODE": "C24SOC401T",
+      "SUBJECT NAME": "Sociology-Social Problems in India"
+    },
+    {
+      "ID": 55,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24CAP403T",
+      "SUBJECT NAME": "Computer Graphics"
+    },
+    {
+      "ID": 56,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24CHE405T(i)",
+      "SUBJECT NAME": "Chemistry-Chemistry of Biomolecules"
+    },
+    {
+      "ID": 57,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24MAT404T",
+      "SUBJECT NAME": "Sequences and Series"
+    },
+    {
+      "ID": 58,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24BSS403T",
+      "SUBJECT NAME": "Organization and Administration"
+    },
+    {
+      "ID": 59,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24BBA403T",
+      "SUBJECT NAME": "Business Administration-Environment Policy and Strategy"
+    },
+    {
+      "ID": 60,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24BCM403T",
+      "SUBJECT NAME": "Commerce-Company Law"
+    },
+    {
+      "ID": 61,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24BMC404T",
+      "SUBJECT NAME": "Writing for Public Relations"
+    },
+    {
+      "ID": 62,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24PUB401T",
+      "SUBJECT NAME": "Public Administration-Public Finance and Financial Administration"
+    },
+    {
+      "ID": 63,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24HIN404T",
+      "SUBJECT NAME": "विशिष्ट काव्य विधा"
+    },
+    {
+      "ID": 64,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24ECO405T",
+      "SUBJECT NAME": "History of Economic Thoughts"
+    },
+    {
+      "ID": 65,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24ENG404T",
+      "SUBJECT NAME": "American Literature (Elective)"
+    },
+    {
+      "ID": 66,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24POL401T",
+      "SUBJECT NAME": "Political Science-Indian Government and Politics (Both Language)"
+    },
+    {
+      "ID": 67,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24GEO405T",
+      "SUBJECT NAME": "Political Geography"
+    },
+    {
+      "ID": 68,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24GEO406T",
+      "SUBJECT NAME": "Regional Geography of World"
+    },
+    {
+      "ID": 69,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24MAT405T(ii)",
+      "SUBJECT NAME": "Operations Research-I"
+    },
+    {
+      "ID": 70,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24BBT401T",
+      "SUBJECT NAME": "Biotechnology-Recombinant DNA Technology"
+    },
+    {
+      "ID": 71,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "C24HIS401T",
+      "SUBJECT NAME": "History-History of India (1757-1947) (Both Language)"
+    },
+    {
+      "ID": 72,
+      "DATE": "08.06.2026",
+      "SUBJECT CODE": "C24AEC301T",
+      "SUBJECT NAME": "English Language and Communication Skills: Level 2"
+    },
+    {
+      "ID": 73,
+      "DATE": "08.06.2026",
+      "SUBJECT CODE": "C24AEC302T",
+      "SUBJECT NAME": "Hindi Nibandh Lekhan-3"
+    },
+    {
+      "ID": 74,
+      "DATE": "08.06.2026",
+      "SUBJECT CODE": "C24AEC401T",
+      "SUBJECT NAME": "संस्कृत भाषा एवं सम्प्रेषण-4"
+    },
+    {
+      "ID": 75,
+      "DATE": "08.06.2026",
+      "SUBJECT CODE": "C24AEC402T",
+      "SUBJECT NAME": "रेखा गण एवं रेखा चित्रण-4"
+    },
+    {
+      "ID": 76,
+      "DATE": "15.06.2026",
+      "SUBJECT CODE": "C24VAC301T",
+      "SUBJECT NAME": "Environmental Studies-II"
+    },
+    {
+      "ID": 77,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC303T",
+      "SUBJECT NAME": "Communication Ethics"
+    },
+    {
+      "ID": 78,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC305T",
+      "SUBJECT NAME": "Sustainable Development Goals"
+    },
+    {
+      "ID": 79,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC313T",
+      "SUBJECT NAME": "Internet Ethics"
+    },
+    {
+      "ID": 80,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC314T(ii)",
+      "SUBJECT NAME": "Fundamentals of Interview Etiquettes"
+    },
+    {
+      "ID": 81,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC328T",
+      "SUBJECT NAME": "Vedic Mathematics-I"
+    },
+    {
+      "ID": 82,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC407T",
+      "SUBJECT NAME": "Polymers and Their Applications"
+    },
+    {
+      "ID": 83,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC408T",
+      "SUBJECT NAME": "Introduction to Satellites"
+    },
+    {
+      "ID": 84,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC409T",
+      "SUBJECT NAME": "Botany-Role of Plants in Human Welfare"
+    },
+    {
+      "ID": 85,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC416T",
+      "SUBJECT NAME": "Geography-Resource Management and Ethics"
+    },
+    {
+      "ID": 86,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC421T",
+      "SUBJECT NAME": "Psychology-Understanding People"
+    },
+    {
+      "ID": 87,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC424T",
+      "SUBJECT NAME": "Understanding State Budget"
+    },
+    {
+      "ID": 88,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC425T",
+      "SUBJECT NAME": "लोक साहित्य एवं संस्कृति-4 (Hindi Language)"
+    },
+    {
+      "ID": 89,
+      "DATE": "10.06.2026",
+      "SUBJECT CODE": "C24VAC428T",
+      "SUBJECT NAME": "Indian Knowledge System in Management"
+    },
+    {
+      "ID": 90,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24MIC420T",
+      "SUBJECT NAME": "Psychology-Child Psychology"
+    },
+    {
+      "ID": 91,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC401T",
+      "SUBJECT NAME": "Data Analysis"
+    },
+    {
+      "ID": 92,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC402T",
+      "SUBJECT NAME": "Basics of Programming Using R"
+    },
+    {
+      "ID": 93,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC403T",
+      "SUBJECT NAME": "Goods and Services Tax"
+    },
+    {
+      "ID": 94,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC405T",
+      "SUBJECT NAME": "Defence Studies-Area Study of North-East India, Practice of NE India"
+    },
+    {
+      "ID": 95,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC406T",
+      "SUBJECT NAME": "Economics-Indian Statistical System"
+    },
+    {
+      "ID": 96,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC407T",
+      "SUBJECT NAME": "International English Language Proficiency"
+    },
+    {
+      "ID": 97,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC409T",
+      "SUBJECT NAME": "Geography-Digital Cartography"
+    },
+    {
+      "ID": 98,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC410T",
+      "SUBJECT NAME": "Physical Education and Sports Training in Yoga Asanas"
+    },
+    {
+      "ID": 99,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC411T",
+      "SUBJECT NAME": "Hindi-विज्ञापन और हिंदी भाषा-4"
+    },
+    {
+      "ID": 100,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC412T",
+      "SUBJECT NAME": "History- Medieval World"
+    },
+    {
+      "ID": 101,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC413T",
+      "SUBJECT NAME": "Home Science-Traditional Embroideries of India"
+    },
+    {
+      "ID": 102,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC415T",
+      "SUBJECT NAME": "Applications of Mathematical Statistics"
+    },
+    {
+      "ID": 103,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC417T",
+      "SUBJECT NAME": "Conceptual Approach to Hindustani Music Vocal"
+    },
+    {
+      "ID": 104,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC419T",
+      "SUBJECT NAME": "Perspective in Democracy"
+    },
+    {
+      "ID": 105,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC421T",
+      "SUBJECT NAME": "State Administration in India"
+    },
+    {
+      "ID": 106,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC422T",
+      "SUBJECT NAME": "Sanskrit-आधुनिक संस्कृत साहित्य"
+    },
+    {
+      "ID": 107,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC423T",
+      "SUBJECT NAME": "Sociology-Industrial Sociology"
+    },
+    {
+      "ID": 108,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC424T",
+      "SUBJECT NAME": "Data Analytics using R"
+    },
+    {
+      "ID": 109,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC425T",
+      "SUBJECT NAME": "Computer of Print Media"
+    },
+    {
+      "ID": 110,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC431T",
+      "SUBJECT NAME": "Cosmetic Chemistry"
+    },
+    {
+      "ID": 111,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC432T",
+      "SUBJECT NAME": "IC Fabrication Technology"
+    },
+    {
+      "ID": 112,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC433T",
+      "SUBJECT NAME": "Introduction to Optics"
+    },
+    {
+      "ID": 113,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC442T",
+      "SUBJECT NAME": "Plant Tissue Culture and Micropropagation"
+    },
+    {
+      "ID": 114,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC443T",
+      "SUBJECT NAME": "Animal Behaviour"
+    },
+    {
+      "ID": 115,
+      "DATE": "12.06.2026",
+      "SUBJECT CODE": "C24VOC418T",
+      "SUBJECT NAME": "Basic Concepts of Immunology"
+    },
+    {
+      "ID": 116,
+      "DATE": "15.06.2026",
+      "SUBJECT CODE": "C24VAC301T",
+      "SUBJECT NAME": "Environmental Studies-II (2nd Sem Main/Re-appear) & 4th Sem (Main)"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Seat Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎓 Exam Seat Finder</h1>
+            <p class="subtitle">Still under development...</p>
+        </div>
+        
+        <div class="input-section">
+            <div class="form-group">
+                <label for="subjectCode">Enter Subject Code</label>
+                <input type="text" id="subjectCode" placeholder="e.g. C24ZOO401T">
+            </div>
+            
+            <button id="submitBtn">🔍 Find Exam Details</button>
+        </div>
+        
+        <div id="result-section" class="result-section hidden">
+            <h2>📋 Exam Details</h2>
+            <div class="result-card">
+                <div class="result-item">
+                    <span class="label">⏰ Exam Time</span>
+                    <span id="examTime" class="value"></span>
+                </div>
+                <div class="result-item">
+                    <span class="label">📅 Date</span>
+                    <span id="examDate" class="value"></span>
+                </div>
+                <div class="result-item">
+                    <span class="label">🔢 Subject Code</span>
+                    <span id="resultSubjectCode" class="value"></span>
+                </div>
+                <div class="result-item">
+                    <span class="label">📚 Subject Name</span>
+                    <span id="subjectName" class="value"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="error-section" class="error-section hidden">
+            <p id="error-message"></p>
+        </div>
+        
+        <div id="history-section" class="history-section hidden">
+            <div class="history-header">
+                <h2>📜 Search History</h2>
+                <button id="downloadBtn" class="download-btn">📥 Download All</button>
+            </div>
+            <div id="history-list" class="history-list"></div>
+        </div>
+        
+        <div class="footer">
+            <p class="made-by">Made by <a href="https://www.instagram.com/brokedplayer" target="_blank" rel="noopener noreferrer">Sahil Jangra</a></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+{
+  "course": "ma2ndsem",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25ECO201T",
+      "SUBJECT NAME": "Microeconomics-II"
+    },
+    {
+      "ID": 2,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25PSS201T",
+      "SUBJECT NAME": "Evolution of Modern Strategic Thought-II"
+    },
+    {
+      "ID": 3,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25POL201T",
+      "SUBJECT NAME": "Indian Political Philosophy"
+    },
+    {
+      "ID": 4,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25YOG201T",
+      "SUBJECT NAME": "Patanjal Yogsutra (Also for PGDY)"
+    },
+    {
+      "ID": 5,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25PSY201T",
+      "SUBJECT NAME": "Physiological Psychology"
+    },
+    {
+      "ID": 6,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25HIS201T",
+      "SUBJECT NAME": "Ancient Societies"
+    },
+    {
+      "ID": 7,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25SOC201T",
+      "SUBJECT NAME": "Indian Society and Culture"
+    },
+    {
+      "ID": 8,
+      "DATE": "25.05.2026",
+      "SUBJECT CODE": "P25PUB201T",
+      "SUBJECT NAME": "Administrative Thinkers-II"
+    },
+    {
+      "ID": 9,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25ECO202T",
+      "SUBJECT NAME": "Macroeconomics-II"
+    },
+    {
+      "ID": 10,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25DSS202T",
+      "SUBJECT NAME": "International Relations: Defence Aspects-II"
+    },
+    {
+      "ID": 11,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25POL202T",
+      "SUBJECT NAME": "Indian Political System-II"
+    },
+    {
+      "ID": 12,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25YOG202T",
+      "SUBJECT NAME": "Shrimad Bhagwad Geeta and Samkhya Karika (Also for PGDY)"
+    },
+    {
+      "ID": 13,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25PSY202T",
+      "SUBJECT NAME": "Cognitive Psychology"
+    },
+    {
+      "ID": 14,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25HIS202T",
+      "SUBJECT NAME": "Medieval Societies (Islamic and Europe)"
+    },
+    {
+      "ID": 15,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25SOC202T",
+      "SUBJECT NAME": "Sociological Theory-II"
+    },
+    {
+      "ID": 16,
+      "DATE": "28.05.2026",
+      "SUBJECT CODE": "P25PUB202T",
+      "SUBJECT NAME": "Public Financial Administration"
+    },
+    {
+      "ID": 17,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25ECO203T",
+      "SUBJECT NAME": "Growth and Development-II"
+    },
+    {
+      "ID": 18,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25DSS211T",
+      "SUBJECT NAME": "Military History of India"
+    },
+    {
+      "ID": 19,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25POL203T",
+      "SUBJECT NAME": "International Relations-Issues"
+    },
+    {
+      "ID": 20,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25YOG203T",
+      "SUBJECT NAME": "Alternate Therapy (Also for PGDY)"
+    },
+    {
+      "ID": 21,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25PSY203T",
+      "SUBJECT NAME": "Personality-II"
+    },
+    {
+      "ID": 22,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25HIS211T",
+      "SUBJECT NAME": "Modern World: Political Trends"
+    },
+    {
+      "ID": 23,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25SOC203T",
+      "SUBJECT NAME": "Research Methodology-II"
+    },
+    {
+      "ID": 24,
+      "DATE": "01.06.2026",
+      "SUBJECT CODE": "P25PUB203T",
+      "SUBJECT NAME": "Public Personnel Administration"
+    },
+    {
+      "ID": 25,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25ECO211T",
+      "SUBJECT NAME": "Statistics"
+    },
+    {
+      "ID": 26,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25DSS212T",
+      "SUBJECT NAME": "Study of Major Wars"
+    },
+    {
+      "ID": 27,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25POL204T",
+      "SUBJECT NAME": "Public Administration-II"
+    },
+    {
+      "ID": 28,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25PSY204T",
+      "SUBJECT NAME": "Research Methods & Statistics-II"
+    },
+    {
+      "ID": 29,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25HIS212T",
+      "SUBJECT NAME": "History of Haryana (Mughals to 1947)"
+    },
+    {
+      "ID": 30,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25SOC213T",
+      "SUBJECT NAME": "Sociology of Education"
+    },
+    {
+      "ID": 31,
+      "DATE": "03.06.2026",
+      "SUBJECT CODE": "P25PUB211T",
+      "SUBJECT NAME": "Economic Administration & Public Sector Management"
+    },
+    {
+      "ID": 32,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25DSS213T",
+      "SUBJECT NAME": "Armament and Disarmament"
+    },
+    {
+      "ID": 33,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25POL211T",
+      "SUBJECT NAME": "Research Methodology-II"
+    },
+    {
+      "ID": 34,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25PSY205T",
+      "SUBJECT NAME": "Social Psychology"
+    },
+    {
+      "ID": 35,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25HIS213T",
+      "SUBJECT NAME": "State in India (Mughals to Modern Times)"
+    },
+    {
+      "ID": 36,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25SOC216T",
+      "SUBJECT NAME": "Criminology"
+    },
+    {
+      "ID": 37,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25SOC217T",
+      "SUBJECT NAME": "Cultural Studies"
+    },
+    {
+      "ID": 38,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "P25PUB212T",
+      "SUBJECT NAME": "Police Administration"
+    }
+  ]
+}

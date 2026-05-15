@@ -1,0 +1,12 @@
+{
+  "course": "bba4thsem",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "05.06.2026",
+      "SUBJECT CODE": "BBA-401",
+      "SUBJECT NAME": "Financial Management"
+    }
+  ]
+}

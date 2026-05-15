@@ -1,0 +1,18 @@
+{
+  "course": "ug2ndsem-common",
+  "session": "Evening",
+  "exams": [
+    {
+      "ID": 1,
+      "DATE": "08.06.2026",
+      "SUBJECT CODE": "CALI101/CALI102",
+      "SUBJECT NAME": "L-1(I)-Basic Computer Education"
+    },
+    {
+      "ID": 2,
+      "DATE": "09.06.2026",
+      "SUBJECT CODE": "CYL-201 / EVS-201-L",
+      "SUBJECT NAME": "Environmental Studies (B.A/B.A(Hons.)/Hindi/L.L.B/BAM and other UG Courses)"
+    }
+  ]
+}
